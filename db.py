@@ -1,6 +1,8 @@
 import sqlite3
+import os
 
-DB_PATH = "waschkueche.db"
+
+DB_PATH = os.environ.get("DB_PATH", "waschkueche.db")
 
 
 def init_db():
